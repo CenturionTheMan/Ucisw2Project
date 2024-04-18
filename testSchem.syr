@@ -3,13 +3,13 @@ Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 --> Parameter TMPDIR set to xst/projnav.tmp
 
 
-Total REAL time to Xst completion: 1.00 secs
+Total REAL time to Xst completion: 0.00 secs
 Total CPU time to Xst completion: 0.09 secs
  
 --> Parameter xsthdpdir set to xst
 
 
-Total REAL time to Xst completion: 1.00 secs
+Total REAL time to Xst completion: 0.00 secs
 Total CPU time to Xst completion: 0.09 secs
  
 --> Reading design: testSchem.prj
@@ -109,6 +109,8 @@ Cores Search Directories           : {"RS232 (1)"  }
 =========================================================================
 Compiling vhdl file "C:/Users/lab/Czw1115/Ucisw2Project/PS2_Rx_Module.vhd" in Library work.
 Architecture behavioral of Entity ps2_rx_module is up to date.
+Compiling vhdl file "C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.vhd" in Library work.
+Architecture behavioral of Entity ps2_filter is up to date.
 Compiling vhdl file "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" in Library work.
 Entity <testschem> compiled.
 Entity <testschem> (Architecture <behavioral>) compiled.
@@ -120,19 +122,24 @@ Analyzing hierarchy for entity <testSchem> in library <work> (architecture <beha
 
 Analyzing hierarchy for entity <PS2_Rx_Module> in library <work> (architecture <behavioral>).
 
+Analyzing hierarchy for entity <PS2_FILTER> in library <work> (architecture <behavioral>).
+
 
 =========================================================================
 *                            HDL Analysis                               *
 =========================================================================
 Analyzing Entity <testSchem> in library <work> (Architecture <behavioral>).
-WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 63: Unconnected output port 'TxBusy' of component 'RS232'.
-WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 63: Unconnected output port 'RxRdy' of component 'RS232'.
-WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 63: Unconnected output port 'RxDO' of component 'RS232'.
-WARNING:Xst:2211 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 63: Instantiating black box module <RS232>.
+WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 75: Unconnected output port 'TxBusy' of component 'RS232'.
+WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 75: Unconnected output port 'RxRdy' of component 'RS232'.
+WARNING:Xst:753 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 75: Unconnected output port 'RxDO' of component 'RS232'.
+WARNING:Xst:2211 - "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf" line 75: Instantiating black box module <RS232>.
 Entity <testSchem> analyzed. Unit <testSchem> generated.
 
 Analyzing Entity <PS2_Rx_Module> in library <work> (Architecture <behavioral>).
 Entity <PS2_Rx_Module> analyzed. Unit <PS2_Rx_Module> generated.
+
+Analyzing Entity <PS2_FILTER> in library <work> (Architecture <behavioral>).
+Entity <PS2_FILTER> analyzed. Unit <PS2_FILTER> generated.
 
 
 =========================================================================
@@ -169,6 +176,15 @@ Synthesizing Unit <PS2_Rx_Module>.
 Unit <PS2_Rx_Module> synthesized.
 
 
+Synthesizing Unit <PS2_FILTER>.
+    Related source file is "C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.vhd".
+    Found 8-bit register for signal <currentData>.
+    Found 8-bit register for signal <prevData>.
+    Summary:
+	inferred  16 D-type flip-flop(s).
+Unit <PS2_FILTER> synthesized.
+
+
 Synthesizing Unit <testSchem>.
     Related source file is "C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf".
 Unit <testSchem> synthesized.
@@ -180,8 +196,9 @@ HDL Synthesis Report
 Macro Statistics
 # Counters                                             : 1
  4-bit up counter                                      : 1
-# Registers                                            : 13
+# Registers                                            : 15
  1-bit register                                        : 13
+ 8-bit register                                        : 2
 # Xors                                                 : 1
  1-bit xor8                                            : 1
 
@@ -211,8 +228,8 @@ Macro Statistics
 # FSMs                                                 : 1
 # Counters                                             : 1
  4-bit up counter                                      : 1
-# Registers                                            : 13
- Flip-Flops                                            : 13
+# Registers                                            : 29
+ Flip-Flops                                            : 29
 # Xors                                                 : 1
  1-bit xor8                                            : 1
 
@@ -226,6 +243,8 @@ Optimizing unit <testSchem> ...
 
 Optimizing unit <PS2_Rx_Module> ...
 
+Optimizing unit <PS2_FILTER> ...
+
 Mapping all equations...
 Building and optimizing final netlist ...
 Found area constraint ratio of 100 (+ 5) on block testSchem, actual ratio is 1.
@@ -236,8 +255,8 @@ Final Macro Processing ...
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 19
- Flip-Flops                                            : 19
+# Registers                                            : 35
+ Flip-Flops                                            : 35
 
 =========================================================================
 
@@ -263,35 +282,36 @@ Optimization Goal                  : Speed
 Keep Hierarchy                     : No
 
 Design Statistics
-# IOs                              : 6
+# IOs                              : 7
 
 Cell Usage :
-# BELS                             : 115
+# BELS                             : 121
 #      GND                         : 1
 #      INV                         : 9
 #      LUT1                        : 16
 #      LUT2                        : 12
 #      LUT2_L                      : 1
-#      LUT3                        : 16
+#      LUT3                        : 15
 #      LUT3_L                      : 2
-#      LUT4                        : 17
+#      LUT4                        : 24
 #      LUT4_D                      : 3
-#      LUT4_L                      : 3
+#      LUT4_L                      : 2
 #      MUXCY                       : 16
+#      MUXF5                       : 1
 #      VCC                         : 1
 #      XORCY                       : 18
-# FlipFlops/Latches                : 90
+# FlipFlops/Latches                : 106
 #      FD                          : 9
-#      FDE                         : 35
+#      FDE                         : 51
 #      FDR                         : 20
 #      FDRE                        : 14
 #      FDRSE                       : 1
 #      FDSE                        : 11
 # Clock Buffers                    : 1
 #      BUFGP                       : 1
-# IO Buffers                       : 5
+# IO Buffers                       : 6
 #      IBUF                        : 4
-#      OBUF                        : 1
+#      OBUF                        : 2
 =========================================================================
 
 Device utilization summary:
@@ -299,11 +319,11 @@ Device utilization summary:
 
 Selected Device : 3s500efg320-4 
 
- Number of Slices:                       58  out of   4656     1%  
- Number of Slice Flip Flops:             90  out of   9312     0%  
- Number of 4 input LUTs:                 79  out of   9312     0%  
- Number of IOs:                           6
- Number of bonded IOBs:                   6  out of    232     2%  
+ Number of Slices:                       69  out of   4656     1%  
+ Number of Slice Flip Flops:            106  out of   9312     1%  
+ Number of 4 input LUTs:                 84  out of   9312     0%  
+ Number of IOs:                           7
+ Number of bonded IOBs:                   7  out of    232     3%  
  Number of GCLKs:                         1  out of     24     4%  
 
 ---------------------------
@@ -327,7 +347,7 @@ Clock Information:
 -----------------------------------+------------------------+-------+
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
-Clk_50MHz                          | BUFGP                  | 90    |
+Clk_50MHz                          | BUFGP                  | 106   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -338,9 +358,9 @@ Timing Summary:
 ---------------
 Speed Grade: -4
 
-   Minimum period: 5.845ns (Maximum Frequency: 171.086MHz)
+   Minimum period: 6.877ns (Maximum Frequency: 145.412MHz)
    Minimum input arrival time before clock: 4.646ns
-   Maximum output required time after clock: 4.283ns
+   Maximum output required time after clock: 6.815ns
    Maximum combinational path delay: No path found
 
 Timing Detail:
@@ -349,27 +369,29 @@ All values displayed in nanoseconds (ns)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'Clk_50MHz'
-  Clock period: 5.845ns (frequency: 171.086MHz)
-  Total number of paths / destination ports: 905 / 178
+  Clock period: 6.877ns (frequency: 145.412MHz)
+  Total number of paths / destination ports: 1133 / 210
 -------------------------------------------------------------------------
-Delay:               5.845ns (Levels of Logic = 3)
-  Source:            XLXI_1/cntTx_4 (FF)
-  Destination:       XLXI_1/srTx_0 (FF)
+Delay:               6.877ns (Levels of Logic = 5)
+  Source:            XLXI_2/currentState_FSM_FFd2 (FF)
+  Destination:       XLXI_1/inTxDI_0 (FF)
   Source Clock:      Clk_50MHz rising
   Destination Clock: Clk_50MHz rising
 
-  Data Path: XLXI_1/cntTx_4 to XLXI_1/srTx_0
+  Data Path: XLXI_2/currentState_FSM_FFd2 to XLXI_1/inTxDI_0
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDR:C->Q              3   0.591   0.706  cntTx_4 (cntTx<4>)
-     LUT3:I0->O            1   0.704   0.424  TxBitNo_cmp_eq000016 (TxBitNo_cmp_eq000016)
-     LUT4:I3->O            5   0.704   0.637  TxBitNo_cmp_eq000024 (TxBitNo_cmp_eq0000)
-     LUT4:I3->O            9   0.704   0.820  srTx_not00011 (srTx_not0001)
-     FDE:CE                    0.555          srTx_0
+     FDR:C->Q              6   0.591   0.673  XLXI_2/currentState_FSM_FFd2 (XLXI_2/currentState_FSM_FFd2)
+     LUT4:I3->O            1   0.704   0.424  XLXI_4/DATA_READY_OUT_and0000123_SW0 (N2)
+     LUT4:I3->O            2   0.704   0.451  XLXI_4/DATA_READY_OUT_and0000123 (F0_out_OBUF)
+     LUT4:I3->O            3   0.704   0.610  XLXI_4/DATA_READY_OUT_and000036 (DATA_READYY)
+     begin scope: 'XLXI_1'
+     LUT2:I1->O            8   0.704   0.757  inTxDI_and00001 (inTxDI_and0000)
+     FDE:CE                    0.555          inTxDI_0
     ----------------------------------------
-    Total                      5.845ns (3.258ns logic, 2.587ns route)
-                                       (55.7% logic, 44.3% route)
+    Total                      6.877ns (3.962ns logic, 2.915ns route)
+                                       (57.6% logic, 42.4% route)
 
 =========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'Clk_50MHz'
@@ -393,33 +415,34 @@ Offset:              4.646ns (Levels of Logic = 2)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'Clk_50MHz'
-  Total number of paths / destination ports: 1 / 1
+  Total number of paths / destination ports: 11 / 2
 -------------------------------------------------------------------------
-Offset:              4.283ns (Levels of Logic = 2)
-  Source:            XLXI_1/srTx_0 (FF)
-  Destination:       RS232_TxD (PAD)
+Offset:              6.815ns (Levels of Logic = 3)
+  Source:            XLXI_2/currentState_FSM_FFd2 (FF)
+  Destination:       F0_out (PAD)
   Source Clock:      Clk_50MHz rising
 
-  Data Path: XLXI_1/srTx_0 to RS232_TxD
+  Data Path: XLXI_2/currentState_FSM_FFd2 to F0_out
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDE:C->Q              1   0.591   0.420  srTx_0 (RS232_TxD)
-     end scope: 'XLXI_1'
-     OBUF:I->O                 3.272          RS232_TxD_OBUF (RS232_TxD)
+     FDR:C->Q              6   0.591   0.673  XLXI_2/currentState_FSM_FFd2 (XLXI_2/currentState_FSM_FFd2)
+     LUT4:I3->O            1   0.704   0.424  XLXI_4/DATA_READY_OUT_and0000123_SW0 (N2)
+     LUT4:I3->O            2   0.704   0.447  XLXI_4/DATA_READY_OUT_and0000123 (F0_out_OBUF)
+     OBUF:I->O                 3.272          F0_out_OBUF (F0_out)
     ----------------------------------------
-    Total                      4.283ns (3.863ns logic, 0.420ns route)
-                                       (90.2% logic, 9.8% route)
+    Total                      6.815ns (5.271ns logic, 1.544ns route)
+                                       (77.3% logic, 22.7% route)
 
 =========================================================================
 
 
 Total REAL time to Xst completion: 5.00 secs
-Total CPU time to Xst completion: 4.39 secs
+Total CPU time to Xst completion: 4.59 secs
  
 --> 
 
-Total memory usage is 4516088 kilobytes
+Total memory usage is 4516056 kilobytes
 
 Number of errors   :    0 (   0 filtered)
 Number of warnings :    4 (   0 filtered)

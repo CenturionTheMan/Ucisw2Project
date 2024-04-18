@@ -1,2 +1,3 @@
 vhdl work "PS2_Rx_Module.vhd"
+vhdl work "PS2_FILTER.vhd"
 vhdl work "testSchem.vhf"

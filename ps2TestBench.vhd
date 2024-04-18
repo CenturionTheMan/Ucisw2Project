@@ -103,9 +103,14 @@ BEGIN
 		end procedure;
 	BEGIN
 		wait for 15 us;
+		TransmPS2( X"81" );
+		wait for 200 us;
+		TransmPS2( X"81" );
+		wait for 200 us;
 		TransmPS2( X"F0" );
 		wait for 200 us;
 		TransmPS2( X"81" );
+		
 		wait; -- will wait forever
 	END PROCESS;
 

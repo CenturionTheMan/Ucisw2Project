@@ -7,7 +7,7 @@
 -- \   \   \/     Version : 14.7
 --  \   \         Application : sch2hdl
 --  /   /         Filename : testSchem.vhf
--- /___/   /\     Timestamp : 03/21/2024 13:21:16
+-- /___/   /\     Timestamp : 04/18/2024 13:36:51
 -- \   \  /  \ 
 --  \___\/\___\ 
 --
@@ -31,12 +31,15 @@ entity testSchem is
           PS2_Clk   : in    std_logic; 
           PS2_Data  : in    std_logic; 
           RS232_RxD : in    std_logic; 
+          F0_out    : out   std_logic; 
           RS232_TxD : out   std_logic);
 end testSchem;
 
 architecture BEHAVIORAL of testSchem is
-   signal XLXN_1    : std_logic_vector (7 downto 0);
-   signal XLXN_2    : std_logic;
+   signal DATA_READYY : std_logic;
+   signal XLXN_53     : std_logic;
+   signal XLXN_54     : std_logic_vector (7 downto 0);
+   signal XLXN_55     : std_logic_vector (7 downto 0);
    component RS232
       port ( Clk_50MHz : in    std_logic; 
              Reset     : in    std_logic; 
@@ -59,14 +62,23 @@ architecture BEHAVIORAL of testSchem is
              DATA_OUT   : out   std_logic_vector (7 downto 0));
    end component;
    
+   component PS2_FILTER
+      port ( DATA_READY     : in    std_logic; 
+             CLK            : in    std_logic; 
+             DATA_IN        : in    std_logic_vector (7 downto 0); 
+             F0             : out   std_logic; 
+             DATA_READY_OUT : out   std_logic; 
+             DATA_OUT       : out   std_logic_vector (7 downto 0));
+   end component;
+   
 begin
    XLXI_1 : RS232
       port map (Clk_Sys=>Clk_50MHz,
                 Clk_50MHz=>Clk_50MHz,
                 Reset=>BTN_SOUTH,
                 RS232_RxD=>RS232_RxD,
-                TxDI(7 downto 0)=>XLXN_1(7 downto 0),
-                TxStart=>XLXN_2,
+                TxDI(7 downto 0)=>XLXN_55(7 downto 0),
+                TxStart=>DATA_READYY,
                 RS232_TxD=>RS232_TxD,
                 RxDO=>open,
                 RxRdy=>open,
@@ -77,8 +89,16 @@ begin
                 PS2_CLK=>PS2_Clk,
                 PS2_DATA=>PS2_Data,
                 RESET=>BTN_SOUTH,
-                DATA_OUT(7 downto 0)=>XLXN_1(7 downto 0),
-                DATA_READY=>XLXN_2);
+                DATA_OUT(7 downto 0)=>XLXN_54(7 downto 0),
+                DATA_READY=>XLXN_53);
+   
+   XLXI_4 : PS2_FILTER
+      port map (CLK=>Clk_50MHz,
+                DATA_IN(7 downto 0)=>XLXN_54(7 downto 0),
+                DATA_READY=>XLXN_53,
+                DATA_OUT(7 downto 0)=>XLXN_55(7 downto 0),
+                DATA_READY_OUT=>DATA_READYY,
+                F0=>F0_out);
    
 end BEHAVIORAL;
 

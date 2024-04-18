@@ -1,0 +1,2 @@
+vhdl work "PS2_FILTER.vhd"
+vhdl work "ps2FilterTestBench.vhd"

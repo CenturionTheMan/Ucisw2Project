@@ -36,389 +36,425 @@ INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and
 Timing constraint: NET "Clk_50MHz_BUFGP/IBUFG" PERIOD = 20 ns HIGH 50%;
 For more information, see Period Analysis in the Timing Closure User Guide (UG612).
 
- 460 paths analyzed, 154 endpoints analyzed, 0 failing endpoints
+ 670 paths analyzed, 189 endpoints analyzed, 0 failing endpoints
  0 timing errors detected. (0 setup errors, 0 hold errors, 0 component switching limit errors)
- Minimum period is   5.846ns.
+ Minimum period is   6.378ns.
 --------------------------------------------------------------------------------
 
-Paths for end point XLXI_1/srTx_4 (SLICE_X53Y60.CE), 12 paths
+Paths for end point XLXI_1/inTxDI_5 (SLICE_X53Y61.CE), 21 paths
 --------------------------------------------------------------------------------
-Slack (setup path):     14.154ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_3 (FF)
-  Destination:          XLXI_1/srTx_4 (FF)
+Slack (setup path):     13.622ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_7 (FF)
+  Destination:          XLXI_1/inTxDI_5 (FF)
   Requirement:          20.000ns
-  Data Path Delay:      5.846ns (Levels of Logic = 3)
+  Data Path Delay:      6.378ns (Levels of Logic = 4)
   Clock Path Skew:      0.000ns
   Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Maximum Data Path: XLXI_1/cntTx_3 to XLXI_1/srTx_4
+  Maximum Data Path: XLXI_4/prevData_7 to XLXI_1/inTxDI_5
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X51Y62.YQ      Tcko                  0.587   XLXI_1/cntTx<2>
-                                                       XLXI_1/cntTx_3
-    SLICE_X50Y63.F3      net (fanout=2)        0.714   XLXI_1/cntTx<3>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_4
+    SLICE_X53Y65.XQ      Tcko                  0.591   XLXI_4/prevData<7>
+                                                       XLXI_4/prevData_7
+    SLICE_X53Y67.F3      net (fanout=1)        0.643   XLXI_4/prevData<7>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_5
     -------------------------------------------------  ---------------------------
-    Total                                      5.846ns (3.309ns logic, 2.537ns route)
-                                                       (56.6% logic, 43.4% route)
+    Total                                      6.378ns (4.072ns logic, 2.306ns route)
+                                                       (63.8% logic, 36.2% route)
 
 --------------------------------------------------------------------------------
-Slack (setup path):     14.381ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_0 (FF)
-  Destination:          XLXI_1/srTx_4 (FF)
+Slack (setup path):     13.766ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_5 (FF)
+  Destination:          XLXI_1/inTxDI_5 (FF)
   Requirement:          20.000ns
-  Data Path Delay:      5.619ns (Levels of Logic = 3)
+  Data Path Delay:      6.232ns (Levels of Logic = 4)
+  Clock Path Skew:      -0.002ns (0.016 - 0.018)
+  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
+  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: XLXI_4/prevData_5 to XLXI_1/inTxDI_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X53Y66.XQ      Tcko                  0.591   XLXI_4/prevData<5>
+                                                       XLXI_4/prevData_5
+    SLICE_X53Y67.F1      net (fanout=1)        0.497   XLXI_4/prevData<5>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_5
+    -------------------------------------------------  ---------------------------
+    Total                                      6.232ns (4.072ns logic, 2.160ns route)
+                                                       (65.3% logic, 34.7% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     13.827ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_2/currentState_FSM_FFd2 (FF)
+  Destination:          XLXI_1/inTxDI_5 (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      6.166ns (Levels of Logic = 4)
+  Clock Path Skew:      -0.007ns (0.016 - 0.023)
+  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
+  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: XLXI_2/currentState_FSM_FFd2 to XLXI_1/inTxDI_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X54Y65.YQ      Tcko                  0.652   XLXI_2/currentState_FSM_FFd2
+                                                       XLXI_2/currentState_FSM_FFd2
+    SLICE_X53Y69.G3      net (fanout=6)        0.738   XLXI_2/currentState_FSM_FFd2
+    SLICE_X53Y69.Y       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123_SW0
+    SLICE_X53Y69.F4      net (fanout=1)        0.023   N2
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_5
+    -------------------------------------------------  ---------------------------
+    Total                                      6.166ns (4.133ns logic, 2.033ns route)
+                                                       (67.0% logic, 33.0% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point XLXI_1/inTxDI_4 (SLICE_X53Y61.CE), 21 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     13.622ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_7 (FF)
+  Destination:          XLXI_1/inTxDI_4 (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      6.378ns (Levels of Logic = 4)
   Clock Path Skew:      0.000ns
   Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Maximum Data Path: XLXI_1/cntTx_0 to XLXI_1/srTx_4
+  Maximum Data Path: XLXI_4/prevData_7 to XLXI_1/inTxDI_4
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X51Y61.XQ      Tcko                  0.591   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_0
-    SLICE_X50Y63.F1      net (fanout=2)        0.483   XLXI_1/cntTx<0>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_4
+    SLICE_X53Y65.XQ      Tcko                  0.591   XLXI_4/prevData<7>
+                                                       XLXI_4/prevData_7
+    SLICE_X53Y67.F3      net (fanout=1)        0.643   XLXI_4/prevData<7>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_4
     -------------------------------------------------  ---------------------------
-    Total                                      5.619ns (3.313ns logic, 2.306ns route)
-                                                       (59.0% logic, 41.0% route)
+    Total                                      6.378ns (4.072ns logic, 2.306ns route)
+                                                       (63.8% logic, 36.2% route)
 
 --------------------------------------------------------------------------------
-Slack (setup path):     14.431ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_8 (FF)
-  Destination:          XLXI_1/srTx_4 (FF)
+Slack (setup path):     13.766ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_5 (FF)
+  Destination:          XLXI_1/inTxDI_4 (FF)
   Requirement:          20.000ns
-  Data Path Delay:      5.569ns (Levels of Logic = 3)
+  Data Path Delay:      6.232ns (Levels of Logic = 4)
+  Clock Path Skew:      -0.002ns (0.016 - 0.018)
+  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
+  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: XLXI_4/prevData_5 to XLXI_1/inTxDI_4
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X53Y66.XQ      Tcko                  0.591   XLXI_4/prevData<5>
+                                                       XLXI_4/prevData_5
+    SLICE_X53Y67.F1      net (fanout=1)        0.497   XLXI_4/prevData<5>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_4
+    -------------------------------------------------  ---------------------------
+    Total                                      6.232ns (4.072ns logic, 2.160ns route)
+                                                       (65.3% logic, 34.7% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     13.827ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_2/currentState_FSM_FFd2 (FF)
+  Destination:          XLXI_1/inTxDI_4 (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      6.166ns (Levels of Logic = 4)
+  Clock Path Skew:      -0.007ns (0.016 - 0.023)
+  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
+  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: XLXI_2/currentState_FSM_FFd2 to XLXI_1/inTxDI_4
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X54Y65.YQ      Tcko                  0.652   XLXI_2/currentState_FSM_FFd2
+                                                       XLXI_2/currentState_FSM_FFd2
+    SLICE_X53Y69.G3      net (fanout=6)        0.738   XLXI_2/currentState_FSM_FFd2
+    SLICE_X53Y69.Y       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123_SW0
+    SLICE_X53Y69.F4      net (fanout=1)        0.023   N2
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X53Y61.CE      net (fanout=4)        0.887   XLXI_1/inTxDI_and0000
+    SLICE_X53Y61.CLK     Tceck                 0.555   XLXI_1/inTxDI<5>
+                                                       XLXI_1/inTxDI_4
+    -------------------------------------------------  ---------------------------
+    Total                                      6.166ns (4.133ns logic, 2.033ns route)
+                                                       (67.0% logic, 33.0% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point XLXI_1/inTxDI_7 (SLICE_X55Y58.CE), 21 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     13.800ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_7 (FF)
+  Destination:          XLXI_1/inTxDI_7 (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      6.200ns (Levels of Logic = 4)
   Clock Path Skew:      0.000ns
   Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Maximum Data Path: XLXI_1/cntTx_8 to XLXI_1/srTx_4
+  Maximum Data Path: XLXI_4/prevData_7 to XLXI_1/inTxDI_7
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X51Y65.XQ      Tcko                  0.591   XLXI_1/cntTx<8>
-                                                       XLXI_1/cntTx_8
-    SLICE_X50Y63.F2      net (fanout=2)        0.433   XLXI_1/cntTx<8>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_4
+    SLICE_X53Y65.XQ      Tcko                  0.591   XLXI_4/prevData<7>
+                                                       XLXI_4/prevData_7
+    SLICE_X53Y67.F3      net (fanout=1)        0.643   XLXI_4/prevData<7>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X55Y58.CE      net (fanout=4)        0.709   XLXI_1/inTxDI_and0000
+    SLICE_X55Y58.CLK     Tceck                 0.555   XLXI_1/inTxDI<7>
+                                                       XLXI_1/inTxDI_7
     -------------------------------------------------  ---------------------------
-    Total                                      5.569ns (3.313ns logic, 2.256ns route)
-                                                       (59.5% logic, 40.5% route)
+    Total                                      6.200ns (4.072ns logic, 2.128ns route)
+                                                       (65.7% logic, 34.3% route)
 
 --------------------------------------------------------------------------------
-
-Paths for end point XLXI_1/srTx_3 (SLICE_X53Y60.CE), 12 paths
---------------------------------------------------------------------------------
-Slack (setup path):     14.154ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_3 (FF)
-  Destination:          XLXI_1/srTx_3 (FF)
+Slack (setup path):     13.946ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_4/prevData_5 (FF)
+  Destination:          XLXI_1/inTxDI_7 (FF)
   Requirement:          20.000ns
-  Data Path Delay:      5.846ns (Levels of Logic = 3)
+  Data Path Delay:      6.054ns (Levels of Logic = 4)
   Clock Path Skew:      0.000ns
   Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Maximum Data Path: XLXI_1/cntTx_3 to XLXI_1/srTx_3
+  Maximum Data Path: XLXI_4/prevData_5 to XLXI_1/inTxDI_7
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X51Y62.YQ      Tcko                  0.587   XLXI_1/cntTx<2>
-                                                       XLXI_1/cntTx_3
-    SLICE_X50Y63.F3      net (fanout=2)        0.714   XLXI_1/cntTx<3>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_3
+    SLICE_X53Y66.XQ      Tcko                  0.591   XLXI_4/prevData<5>
+                                                       XLXI_4/prevData_5
+    SLICE_X53Y67.F1      net (fanout=1)        0.497   XLXI_4/prevData<5>
+    SLICE_X53Y67.X       Tilo                  0.704   XLXI_4/DATA_READY_OUT_and000014
+                                                       XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.F2      net (fanout=1)        0.391   XLXI_4/DATA_READY_OUT_and000014
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X55Y58.CE      net (fanout=4)        0.709   XLXI_1/inTxDI_and0000
+    SLICE_X55Y58.CLK     Tceck                 0.555   XLXI_1/inTxDI<7>
+                                                       XLXI_1/inTxDI_7
     -------------------------------------------------  ---------------------------
-    Total                                      5.846ns (3.309ns logic, 2.537ns route)
-                                                       (56.6% logic, 43.4% route)
+    Total                                      6.054ns (4.072ns logic, 1.982ns route)
+                                                       (67.3% logic, 32.7% route)
 
 --------------------------------------------------------------------------------
-Slack (setup path):     14.381ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_0 (FF)
-  Destination:          XLXI_1/srTx_3 (FF)
+Slack (setup path):     14.011ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               XLXI_2/currentState_FSM_FFd1 (FF)
+  Destination:          XLXI_1/inTxDI_7 (FF)
   Requirement:          20.000ns
-  Data Path Delay:      5.619ns (Levels of Logic = 3)
+  Data Path Delay:      5.989ns (Levels of Logic = 4)
   Clock Path Skew:      0.000ns
   Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Maximum Data Path: XLXI_1/cntTx_0 to XLXI_1/srTx_3
+  Maximum Data Path: XLXI_2/currentState_FSM_FFd1 to XLXI_1/inTxDI_7
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X51Y61.XQ      Tcko                  0.591   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_0
-    SLICE_X50Y63.F1      net (fanout=2)        0.483   XLXI_1/cntTx<0>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_3
+    SLICE_X54Y62.XQ      Tcko                  0.592   XLXI_2/currentState_FSM_FFd1
+                                                       XLXI_2/currentState_FSM_FFd1
+    SLICE_X53Y69.G2      net (fanout=5)        0.799   XLXI_2/currentState_FSM_FFd1
+    SLICE_X53Y69.Y       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123_SW0
+    SLICE_X53Y69.F4      net (fanout=1)        0.023   N2
+    SLICE_X53Y69.X       Tilo                  0.704   F0_out_OBUF
+                                                       XLXI_4/DATA_READY_OUT_and0000123
+    SLICE_X52Y64.G4      net (fanout=2)        0.340   F0_out_OBUF
+    SLICE_X52Y64.Y       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_4/DATA_READY_OUT_and000036
+    SLICE_X52Y64.F4      net (fanout=2)        0.045   DATA_READYY
+    SLICE_X52Y64.X       Tilo                  0.759   XLXI_1/inTxDI_and0000
+                                                       XLXI_1/inTxDI_and00001
+    SLICE_X55Y58.CE      net (fanout=4)        0.709   XLXI_1/inTxDI_and0000
+    SLICE_X55Y58.CLK     Tceck                 0.555   XLXI_1/inTxDI<7>
+                                                       XLXI_1/inTxDI_7
     -------------------------------------------------  ---------------------------
-    Total                                      5.619ns (3.313ns logic, 2.306ns route)
-                                                       (59.0% logic, 41.0% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     14.431ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_8 (FF)
-  Destination:          XLXI_1/srTx_3 (FF)
-  Requirement:          20.000ns
-  Data Path Delay:      5.569ns (Levels of Logic = 3)
-  Clock Path Skew:      0.000ns
-  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
-  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
-  Clock Uncertainty:    0.000ns
-
-  Maximum Data Path: XLXI_1/cntTx_8 to XLXI_1/srTx_3
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X51Y65.XQ      Tcko                  0.591   XLXI_1/cntTx<8>
-                                                       XLXI_1/cntTx_8
-    SLICE_X50Y63.F2      net (fanout=2)        0.433   XLXI_1/cntTx<8>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.G2      net (fanout=2)        0.331   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X51Y60.Y       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/TxBitNo_cmp_eq000024
-    SLICE_X51Y60.F3      net (fanout=3)        0.048   XLXI_1/TxBitNo_cmp_eq0000
-    SLICE_X51Y60.X       Tilo                  0.704   XLXI_1/srTx_not0001
-                                                       XLXI_1/srTx_not00011
-    SLICE_X53Y60.CE      net (fanout=5)        1.444   XLXI_1/srTx_not0001
-    SLICE_X53Y60.CLK     Tceck                 0.555   XLXI_1/srTx<4>
-                                                       XLXI_1/srTx_3
-    -------------------------------------------------  ---------------------------
-    Total                                      5.569ns (3.313ns logic, 2.256ns route)
-                                                       (59.5% logic, 40.5% route)
-
---------------------------------------------------------------------------------
-
-Paths for end point XLXI_1/cntTx_0 (SLICE_X51Y61.SR), 10 paths
---------------------------------------------------------------------------------
-Slack (setup path):     14.581ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_7 (FF)
-  Destination:          XLXI_1/cntTx_0 (FF)
-  Requirement:          20.000ns
-  Data Path Delay:      5.419ns (Levels of Logic = 2)
-  Clock Path Skew:      0.000ns
-  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
-  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
-  Clock Uncertainty:    0.000ns
-
-  Maximum Data Path: XLXI_1/cntTx_7 to XLXI_1/cntTx_0
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X51Y64.YQ      Tcko                  0.587   XLXI_1/cntTx<6>
-                                                       XLXI_1/cntTx_7
-    SLICE_X50Y60.G1      net (fanout=3)        1.214   XLXI_1/cntTx<7>
-    SLICE_X50Y60.Y       Tilo                  0.759   XLXI_1/cntTx_or0000
-                                                       XLXI_1/cntTx_or00001_SW0
-    SLICE_X50Y60.F4      net (fanout=1)        0.023   XLXI_1/cntTx_or00001_SW0/O
-    SLICE_X50Y60.X       Tilo                  0.759   XLXI_1/cntTx_or0000
-                                                       XLXI_1/cntTx_or00001
-    SLICE_X51Y61.SR      net (fanout=5)        1.167   XLXI_1/cntTx_or0000
-    SLICE_X51Y61.CLK     Tsrck                 0.910   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_0
-    -------------------------------------------------  ---------------------------
-    Total                                      5.419ns (3.015ns logic, 2.404ns route)
-                                                       (55.6% logic, 44.4% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     14.827ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_3 (FF)
-  Destination:          XLXI_1/cntTx_0 (FF)
-  Requirement:          20.000ns
-  Data Path Delay:      5.173ns (Levels of Logic = 2)
-  Clock Path Skew:      0.000ns
-  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
-  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
-  Clock Uncertainty:    0.000ns
-
-  Maximum Data Path: XLXI_1/cntTx_3 to XLXI_1/cntTx_0
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X51Y62.YQ      Tcko                  0.587   XLXI_1/cntTx<2>
-                                                       XLXI_1/cntTx_3
-    SLICE_X50Y63.F3      net (fanout=2)        0.714   XLXI_1/cntTx<3>
-    SLICE_X50Y63.X       Tilo                  0.759   XLXI_1/TxBitNo_cmp_eq00008
-                                                       XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X50Y60.F3      net (fanout=2)        0.277   XLXI_1/TxBitNo_cmp_eq00008
-    SLICE_X50Y60.X       Tilo                  0.759   XLXI_1/cntTx_or0000
-                                                       XLXI_1/cntTx_or00001
-    SLICE_X51Y61.SR      net (fanout=5)        1.167   XLXI_1/cntTx_or0000
-    SLICE_X51Y61.CLK     Tsrck                 0.910   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_0
-    -------------------------------------------------  ---------------------------
-    Total                                      5.173ns (3.015ns logic, 2.158ns route)
-                                                       (58.3% logic, 41.7% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     15.036ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               XLXI_1/cntTx_1 (FF)
-  Destination:          XLXI_1/cntTx_0 (FF)
-  Requirement:          20.000ns
-  Data Path Delay:      4.964ns (Levels of Logic = 2)
-  Clock Path Skew:      0.000ns
-  Source Clock:         Clk_50MHz_BUFGP rising at 0.000ns
-  Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
-  Clock Uncertainty:    0.000ns
-
-  Maximum Data Path: XLXI_1/cntTx_1 to XLXI_1/cntTx_0
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X51Y61.YQ      Tcko                  0.587   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_1
-    SLICE_X50Y60.G3      net (fanout=3)        0.759   XLXI_1/cntTx<1>
-    SLICE_X50Y60.Y       Tilo                  0.759   XLXI_1/cntTx_or0000
-                                                       XLXI_1/cntTx_or00001_SW0
-    SLICE_X50Y60.F4      net (fanout=1)        0.023   XLXI_1/cntTx_or00001_SW0/O
-    SLICE_X50Y60.X       Tilo                  0.759   XLXI_1/cntTx_or0000
-                                                       XLXI_1/cntTx_or00001
-    SLICE_X51Y61.SR      net (fanout=5)        1.167   XLXI_1/cntTx_or0000
-    SLICE_X51Y61.CLK     Tsrck                 0.910   XLXI_1/cntTx<0>
-                                                       XLXI_1/cntTx_0
-    -------------------------------------------------  ---------------------------
-    Total                                      4.964ns (3.015ns logic, 1.949ns route)
-                                                       (60.7% logic, 39.3% route)
+    Total                                      5.989ns (4.073ns logic, 1.916ns route)
+                                                       (68.0% logic, 32.0% route)
 
 --------------------------------------------------------------------------------
 
 Hold Paths: NET "Clk_50MHz_BUFGP/IBUFG" PERIOD = 20 ns HIGH 50%;
 --------------------------------------------------------------------------------
 
-Paths for end point XLXI_1/inTxDI_5 (SLICE_X54Y57.BX), 1 path
+Paths for end point XLXI_4/prevData_7 (SLICE_X53Y65.BX), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      1.009ns (requirement - (clock path skew + uncertainty - data path))
-  Source:               XLXI_2/dataReg_6 (FF)
-  Destination:          XLXI_1/inTxDI_5 (FF)
+Slack (hold path):      0.943ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               XLXI_4/currentData_7 (FF)
+  Destination:          XLXI_4/prevData_7 (FF)
   Requirement:          0.000ns
-  Data Path Delay:      1.009ns (Levels of Logic = 0)
-  Clock Path Skew:      0.000ns
+  Data Path Delay:      0.945ns (Levels of Logic = 0)
+  Clock Path Skew:      0.002ns (0.004 - 0.002)
   Source Clock:         Clk_50MHz_BUFGP rising at 20.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path: XLXI_2/dataReg_6 to XLXI_1/inTxDI_5
+  Minimum Data Path: XLXI_4/currentData_7 to XLXI_4/prevData_7
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X55Y56.YQ      Tcko                  0.470   XLXI_2/dataReg<7>
-                                                       XLXI_2/dataReg_6
-    SLICE_X54Y57.BX      net (fanout=3)        0.405   XLXI_2/dataReg<6>
-    SLICE_X54Y57.CLK     Tckdi       (-Th)    -0.134   XLXI_1/inTxDI<5>
-                                                       XLXI_1/inTxDI_5
+    SLICE_X53Y63.XQ      Tcko                  0.473   XLXI_4/currentData<7>
+                                                       XLXI_4/currentData_7
+    SLICE_X53Y65.BX      net (fanout=2)        0.379   XLXI_4/currentData<7>
+    SLICE_X53Y65.CLK     Tckdi       (-Th)    -0.093   XLXI_4/prevData<7>
+                                                       XLXI_4/prevData_7
     -------------------------------------------------  ---------------------------
-    Total                                      1.009ns (0.604ns logic, 0.405ns route)
+    Total                                      0.945ns (0.566ns logic, 0.379ns route)
                                                        (59.9% logic, 40.1% route)
 
 --------------------------------------------------------------------------------
 
-Paths for end point XLXI_2/dataReg_0 (SLICE_X55Y62.BY), 1 path
+Paths for end point XLXI_4/prevData_6 (SLICE_X53Y65.BY), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      1.028ns (requirement - (clock path skew + uncertainty - data path))
-  Source:               XLXI_2/dataReg_1 (FF)
-  Destination:          XLXI_2/dataReg_0 (FF)
+Slack (hold path):      0.982ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               XLXI_4/currentData_6 (FF)
+  Destination:          XLXI_4/prevData_6 (FF)
   Requirement:          0.000ns
-  Data Path Delay:      1.028ns (Levels of Logic = 0)
-  Clock Path Skew:      0.000ns
+  Data Path Delay:      0.984ns (Levels of Logic = 0)
+  Clock Path Skew:      0.002ns (0.004 - 0.002)
   Source Clock:         Clk_50MHz_BUFGP rising at 20.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path: XLXI_2/dataReg_1 to XLXI_2/dataReg_0
+  Minimum Data Path: XLXI_4/currentData_6 to XLXI_4/prevData_6
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X55Y62.XQ      Tcko                  0.473   XLXI_2/dataReg<1>
-                                                       XLXI_2/dataReg_1
-    SLICE_X55Y62.BY      net (fanout=3)        0.420   XLXI_2/dataReg<1>
-    SLICE_X55Y62.CLK     Tckdi       (-Th)    -0.135   XLXI_2/dataReg<1>
-                                                       XLXI_2/dataReg_0
+    SLICE_X53Y63.YQ      Tcko                  0.470   XLXI_4/currentData<7>
+                                                       XLXI_4/currentData_6
+    SLICE_X53Y65.BY      net (fanout=2)        0.379   XLXI_4/currentData<6>
+    SLICE_X53Y65.CLK     Tckdi       (-Th)    -0.135   XLXI_4/prevData<7>
+                                                       XLXI_4/prevData_6
     -------------------------------------------------  ---------------------------
-    Total                                      1.028ns (0.608ns logic, 0.420ns route)
-                                                       (59.1% logic, 40.9% route)
+    Total                                      0.984ns (0.605ns logic, 0.379ns route)
+                                                       (61.5% logic, 38.5% route)
 
 --------------------------------------------------------------------------------
 
-Paths for end point XLXI_2/dataReg_7 (SLICE_X55Y56.BX), 1 path
+Paths for end point XLXI_4/currentData_7 (SLICE_X53Y63.BX), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      1.029ns (requirement - (clock path skew + uncertainty - data path))
+Slack (hold path):      0.991ns (requirement - (clock path skew + uncertainty - data path))
   Source:               XLXI_2/dataReg_8 (FF)
-  Destination:          XLXI_2/dataReg_7 (FF)
+  Destination:          XLXI_4/currentData_7 (FF)
   Requirement:          0.000ns
-  Data Path Delay:      1.033ns (Levels of Logic = 0)
-  Clock Path Skew:      0.004ns (0.009 - 0.005)
+  Data Path Delay:      0.984ns (Levels of Logic = 0)
+  Clock Path Skew:      -0.007ns (0.014 - 0.021)
   Source Clock:         Clk_50MHz_BUFGP rising at 20.000ns
   Destination Clock:    Clk_50MHz_BUFGP rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path: XLXI_2/dataReg_8 to XLXI_2/dataReg_7
+  Minimum Data Path: XLXI_2/dataReg_8 to XLXI_4/currentData_7
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X55Y58.YQ      Tcko                  0.470   XLXI_2/dataReg<9>
+    SLICE_X55Y63.YQ      Tcko                  0.470   XLXI_2/dataReg<9>
                                                        XLXI_2/dataReg_8
-    SLICE_X55Y56.BX      net (fanout=3)        0.470   XLXI_2/dataReg<8>
-    SLICE_X55Y56.CLK     Tckdi       (-Th)    -0.093   XLXI_2/dataReg<7>
-                                                       XLXI_2/dataReg_7
+    SLICE_X53Y63.BX      net (fanout=4)        0.421   XLXI_2/dataReg<8>
+    SLICE_X53Y63.CLK     Tckdi       (-Th)    -0.093   XLXI_4/currentData<7>
+                                                       XLXI_4/currentData_7
     -------------------------------------------------  ---------------------------
-    Total                                      1.033ns (0.563ns logic, 0.470ns route)
-                                                       (54.5% logic, 45.5% route)
+    Total                                      0.984ns (0.563ns logic, 0.421ns route)
+                                                       (57.2% logic, 42.8% route)
 
 --------------------------------------------------------------------------------
 
@@ -428,26 +464,26 @@ Slack: 18.348ns (period - (min low pulse limit / (low pulse / period)))
   Period: 20.000ns
   Low pulse: 10.000ns
   Low pulse limit: 0.826ns (Tcl)
-  Physical resource: XLXI_1/srTx<8>/CLK
-  Logical resource: XLXI_1/srTx_8/CK
-  Location pin: SLICE_X52Y57.CLK
+  Physical resource: XLXI_2/currentState_FSM_FFd1/CLK
+  Logical resource: XLXI_2/currentState_FSM_FFd1/CK
+  Location pin: SLICE_X54Y62.CLK
   Clock network: Clk_50MHz_BUFGP
 --------------------------------------------------------------------------------
 Slack: 18.348ns (period - (min high pulse limit / (high pulse / period)))
   Period: 20.000ns
   High pulse: 10.000ns
   High pulse limit: 0.826ns (Tch)
-  Physical resource: XLXI_1/srTx<8>/CLK
-  Logical resource: XLXI_1/srTx_8/CK
-  Location pin: SLICE_X52Y57.CLK
+  Physical resource: XLXI_2/currentState_FSM_FFd1/CLK
+  Logical resource: XLXI_2/currentState_FSM_FFd1/CK
+  Location pin: SLICE_X54Y62.CLK
   Clock network: Clk_50MHz_BUFGP
 --------------------------------------------------------------------------------
 Slack: 18.348ns (period - min period limit)
   Period: 20.000ns
   Min period limit: 1.652ns (605.327MHz) (Tcp)
-  Physical resource: XLXI_1/srTx<8>/CLK
-  Logical resource: XLXI_1/srTx_8/CK
-  Location pin: SLICE_X52Y57.CLK
+  Physical resource: XLXI_2/currentState_FSM_FFd1/CLK
+  Logical resource: XLXI_2/currentState_FSM_FFd1/CK
+  Location pin: SLICE_X54Y62.CLK
   Clock network: Clk_50MHz_BUFGP
 --------------------------------------------------------------------------------
 
@@ -464,7 +500,7 @@ Clock to Setup on destination clock Clk_50MHz
                | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 ---------------+---------+---------+---------+---------+
-Clk_50MHz      |    5.846|         |         |         |
+Clk_50MHz      |    6.378|         |         |         |
 ---------------+---------+---------+---------+---------+
 
 
@@ -473,16 +509,16 @@ Timing summary:
 
 Timing errors: 0  Score: 0  (Setup/Max: 0, Hold: 0)
 
-Constraints cover 460 paths, 0 nets, and 214 connections
+Constraints cover 670 paths, 0 nets, and 267 connections
 
 Design statistics:
-   Minimum period:   5.846ns{1}   (Maximum frequency: 171.057MHz)
+   Minimum period:   6.378ns{1}   (Maximum frequency: 156.789MHz)
 
 
 ------------------------------------Footnotes-----------------------------------
 1)  The minimum period statistic assumes all single cycle delays.
 
-Analysis completed Thu Mar 21 13:21:40 2024 
+Analysis completed Thu Apr 18 13:37:15 2024 
 --------------------------------------------------------------------------------
 
 Trace Settings:
