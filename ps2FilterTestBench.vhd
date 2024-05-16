@@ -60,8 +60,7 @@ ARCHITECTURE behavior OF ps2FilterTestBench IS
    signal DATA_OUT : std_logic_vector(7 downto 0);
    signal F0 : std_logic;
    signal DATA_READY_OUT : std_logic;
-   -- No clocks detected in port list. Replace <clock> below with 
-   -- appropriate port name 
+
  
    constant CLK_period : time := 20 ns;
  
@@ -94,50 +93,50 @@ BEGIN
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"F0";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		wait for 15 us;
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"F0";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
    end process;
 
 END;

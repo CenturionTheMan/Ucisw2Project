@@ -15,8 +15,7 @@
         <signal name="XLXN_53" />
         <signal name="XLXN_54(7:0)" />
         <signal name="XLXN_55(7:0)" />
-        <signal name="DATA_READYY">
-        </signal>
+        <signal name="DATA_READYY" />
         <signal name="F0_out" />
         <port polarity="Input" name="RS232_RxD" />
         <port polarity="Output" name="RS232_TxD" />
@@ -53,7 +52,7 @@
             <line x2="432" y1="-32" y2="-32" x1="368" />
         </blockdef>
         <blockdef name="PS2_FILTER">
-            <timestamp>2024-4-18T11:33:53</timestamp>
+            <timestamp>2024-5-16T13:25:44</timestamp>
             <line x2="0" y1="32" y2="32" x1="64" />
             <line x2="0" y1="-160" y2="-160" x1="64" />
             <rect width="64" x="0" y="-44" height="24" />
