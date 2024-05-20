@@ -1,2 +1,0 @@
-vhdl isim_temp "PS2_FILTER.vhd"
-vhdl isim_temp "ps2FilterTestBench.vhd"

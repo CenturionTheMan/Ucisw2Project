@@ -1,9 +1,0 @@
-[Inputs]
-DATA_READY
-CLK
-=DATA_IN[7:0]=
-[Outputs]
-F0
-DATA_READY_OUT
-=DATA_OUT[7:0]=
-[BiDir]

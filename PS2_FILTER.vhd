@@ -48,4 +48,3 @@ F0 <= f0Signal;
 DATA_READY_OUT <= dataReadyOutSignal;
 
 end Behavioral;
-
