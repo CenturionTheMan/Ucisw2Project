@@ -1,6 +1,10 @@
-EN testschem NULL C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf sub00/vhpl02 1713440218
-AR ps2_rx_module behavioral C:/Users/lab/Czw1115/Ucisw2Project/PS2_Rx_Module.vhd sub00/vhpl01 1713440215
-AR ps2_filter behavioral C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.vhd sub00/vhpl05 1713440217
-AR testschem behavioral C:/Users/lab/Czw1115/Ucisw2Project/testSchem.vhf sub00/vhpl03 1713440219
-EN ps2_rx_module NULL C:/Users/lab/Czw1115/Ucisw2Project/PS2_Rx_Module.vhd sub00/vhpl00 1713440214
-EN ps2_filter NULL C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.vhd sub00/vhpl04 1713440216
+EN ps2_f0_display NULL C:/Users/lab/Czw1115/PS2_F0_DISPLAY.vhd sub00/vhpl08 1716282709
+EN ps2_last_bit_inverser NULL C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.vhd sub00/vhpl06 1715852132
+EN testschem NULL C:/Users/lab/Czw1115/testSchem.vhf sub00/vhpl02 1716282711
+AR ps2_rx_module behavioral C:/Users/lab/Czw1115/PS2_Rx_Module.vhd sub00/vhpl01 1716282706
+AR ps2_f0_display behavioral C:/Users/lab/Czw1115/PS2_F0_DISPLAY.vhd sub00/vhpl09 1716282710
+AR ps2_last_bit_inverser behavioral C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.vhd sub00/vhpl07 1715852133
+AR ps2_filter behavioral C:/Users/lab/Czw1115/PS2_FILTER.vhd sub00/vhpl05 1716282708
+AR testschem behavioral C:/Users/lab/Czw1115/testSchem.vhf sub00/vhpl03 1716282712
+EN ps2_rx_module NULL C:/Users/lab/Czw1115/PS2_Rx_Module.vhd sub00/vhpl00 1716282705
+EN ps2_filter NULL C:/Users/lab/Czw1115/PS2_FILTER.vhd sub00/vhpl04 1716282707

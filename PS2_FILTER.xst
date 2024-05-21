@@ -1,5 +1,5 @@
-set -tmpdir "C:/Users/lab/Czw1115/Ucisw2Project/xst/projnav.tmp"
-set -xsthdpdir "C:/Users/lab/Czw1115/Ucisw2Project/xst"
+set -tmpdir "C:/Users/lab/Czw1115/xst/projnav.tmp"
+set -xsthdpdir "C:/Users/lab/Czw1115/xst"
 elaborate
 -ifn PS2_FILTER.prj
 -ifmt mixed

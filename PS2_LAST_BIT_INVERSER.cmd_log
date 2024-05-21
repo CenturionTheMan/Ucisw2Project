@@ -1,0 +1,9 @@
+vhdtdtfi -lib work PS2_LAST_BIT_INVERSER.vhd -prj Ucisw2Project -o PS2_LAST_BIT_INVERSER.spl -module PS2_LAST_BIT_INVERSER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_LAST_BIT_INVERSER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.sym 
+vhdtdtfi -lib work PS2_LAST_BIT_INVERSER.vhd -prj Ucisw2Project -o PS2_LAST_BIT_INVERSER.spl -module PS2_LAST_BIT_INVERSER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_LAST_BIT_INVERSER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.sym 
+vhdtdtfi -prj Ucisw2Project -o C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.vhi -module PS2_LAST_BIT_INVERSER -template C:/Xilinx/14.7/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work PS2_LAST_BIT_INVERSER.vhd 
+vhdtdtfi -lib work PS2_LAST_BIT_INVERSER.vhd -prj Ucisw2Project -o PS2_LAST_BIT_INVERSER.spl -module PS2_LAST_BIT_INVERSER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_LAST_BIT_INVERSER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.sym 
+vhdtdtfi -lib work PS2_LAST_BIT_INVERSER.vhd -prj Ucisw2Project -o PS2_LAST_BIT_INVERSER.spl -module PS2_LAST_BIT_INVERSER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_LAST_BIT_INVERSER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_LAST_BIT_INVERSER.sym 

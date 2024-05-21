@@ -9,31 +9,33 @@ Target Device  : xc3s500e
 Target Package : fg320
 Target Speed   : -4
 Mapper Version : spartan3e -- $Revision: 1.55 $
-Mapped Date    : Thu Apr 18 13:37:04 2024
+Mapped Date    : Tue May 21 11:11:55 2024
 
 Design Summary
 --------------
 Number of errors:      0
-Number of warnings:    1
+Number of warnings:    3
 Logic Utilization:
-  Number of Slice Flip Flops:            69 out of   9,312    1%
-  Number of 4 input LUTs:                42 out of   9,312    1%
+  Total Number Slice Registers:          94 out of   9,312    1%
+    Number used as Flip Flops:           77
+    Number used as Latches:              17
+  Number of 4 input LUTs:                55 out of   9,312    1%
 Logic Distribution:
-  Number of occupied Slices:             53 out of   4,656    1%
-    Number of Slices containing only related logic:      53 out of      53 100%
-    Number of Slices containing unrelated logic:          0 out of      53   0%
+  Number of occupied Slices:             71 out of   4,656    1%
+    Number of Slices containing only related logic:      71 out of      71 100%
+    Number of Slices containing unrelated logic:          0 out of      71   0%
       *See NOTES below for an explanation of the effects of unrelated logic.
-  Total Number of 4 input LUTs:          50 out of   9,312    1%
-    Number used as logic:                42
+  Total Number of 4 input LUTs:          63 out of   9,312    1%
+    Number used as logic:                55
     Number used as a route-thru:          8
 
   The Slice Logic Distribution report is not meaningful if the design is
   over-mapped for a non-slice resource or if Placement fails.
 
-  Number of bonded IOBs:                  6 out of     232    2%
+  Number of bonded IOBs:                  5 out of     232    2%
   Number of BUFGMUXs:                     1 out of      24    4%
 
-Average Fanout of Non-Clock Nets:                2.82
+Average Fanout of Non-Clock Nets:                2.51
 
 Peak Memory Usage:  4405 MB
 Total REAL time to MAP completion:  1 secs 
@@ -80,17 +82,24 @@ Section 2 - Warnings
 --------------------
 WARNING:MapLib:701 - Signal RS232_RxD connected to top level port RS232_RxD has
    been removed.
+WARNING:PhysDesignRules:372 - Gated clock. Clock net XLXN_84 is sourced by a
+   combinatorial pin. This is not good design practice. Use the CE pin to
+   control the loading of data into the flip-flop.
+WARNING:PhysDesignRules:372 - Gated clock. Clock net
+   XLXI_8/currentState_cmp_eq0000 is sourced by a combinatorial pin. This is not
+   good design practice. Use the CE pin to control the loading of data into the
+   flip-flop.
 
 Section 3 - Informational
 -------------------------
 INFO:LIT:243 - Logical network XLXI_1/RxRdy has no load.
-INFO:LIT:395 - The above info message is repeated 9 more times for the following
+INFO:LIT:395 - The above info message is repeated 8 more times for the following
    (max. 5 shown):
-   XLXI_1/TxBusy,
    XLXI_1/RxDO<7>,
    XLXI_1/RxDO<6>,
    XLXI_1/RxDO<5>,
-   XLXI_1/RxDO<4>
+   XLXI_1/RxDO<4>,
+   XLXI_1/RxDO<3>
    To see the details of these info messages, please use the -detail switch.
 INFO:MapLib:562 - No environment variables are currently set.
 INFO:MapLib:159 - Net Timing constraints on signal Clk_50MHz are pushed forward
@@ -101,9 +110,9 @@ INFO:LIT:244 - All of the single ended outputs in this design are using slew
 
 Section 4 - Removed Logic Summary
 ---------------------------------
-  86 block(s) removed
-   2 block(s) optimized away
-  86 signal(s) removed
+  81 block(s) removed
+   3 block(s) optimized away
+  81 signal(s) removed
 
 Section 5 - Removed Logic
 -------------------------
@@ -119,7 +128,6 @@ above the place where that logic is listed in the trimming report, then locate
 the lines that are least indented (begin at the leftmost edge).
 
 The signal "XLXI_1/RxRdy" is sourceless and has been removed.
-The signal "XLXI_1/TxBusy" is sourceless and has been removed.
 The signal "XLXI_1/RxDO<7>" is sourceless and has been removed.
 The signal "XLXI_1/RxDO<6>" is sourceless and has been removed.
 The signal "XLXI_1/RxDO<5>" is sourceless and has been removed.
@@ -279,15 +287,6 @@ removed.
           The signal "XLXI_1/Result<0>" is sourceless and has been removed.
    Sourceless block "XLXI_1/iRxBusy_inv1_INV_0" (BUF) removed.
     The signal "XLXI_1/iRxBusy_inv" is sourceless and has been removed.
-The signal "XLXI_1/ResTxBusy/qBusyExt" is sourceless and has been removed.
- Sourceless block "XLXI_1/ResTxBusy/prevBusyExt" (FF) removed.
-  The signal "XLXI_1/ResTxBusy/prevBusyExt" is sourceless and has been removed.
-   Sourceless block "XLXI_1/ResTxBusy/BusyExt_and00001" (ROM) removed.
-    The signal "XLXI_1/ResTxBusy/BusyExt_and0000" is sourceless and has been
-removed.
-     Sourceless block "XLXI_1/ResTxBusy/BusyExt" (SFF) removed.
-The signal "XLXI_1/ResTxBusy/qBusyInt" is sourceless and has been removed.
- Sourceless block "XLXI_1/ResTxBusy/qBusyExt" (FF) removed.
 
 The trimmed logic reported below is either:
    1. part of a cycle
@@ -298,12 +297,12 @@ The signal "RS232_RxD" is unused and has been removed.
  Unused block "RS232_RxD" (PAD) removed.
 The signal "RS232_RxD_IBUF" is unused and has been removed.
  Unused block "RS232_RxD_IBUF" (BUF) removed.
-Unused block "XLXI_1/ResTxBusy/qBusyInt" (FF) removed.
 
 Optimized Block(s):
 TYPE 		BLOCK
 GND 		XLXI_1/XST_GND
 VCC 		XLXI_1/XST_VCC
+VCC 		XST_VCC
 
 To enable printing of redundant blocks removed and signals merged, set the
 detailed map report option and rerun map.
@@ -317,7 +316,6 @@ Section 6 - IOB Properties
 +---------------------------------------------------------------------------------------------------------------------------------------------------------+
 | BTN_SOUTH                          | IBUF             | INPUT     | LVTTL                |       |          |      |              | PULLDOWN | 0 / 0    |
 | Clk_50MHz                          | IBUF             | INPUT     | LVTTL                |       |          |      |              |          | 0 / 0    |
-| F0_out                             | IOB              | OUTPUT    | LVTTL                |       | 4        | SLOW |              |          | 0 / 0    |
 | PS2_Clk                            | IBUF             | INPUT     | LVCMOS33             |       |          |      |              |          | 0 / 0    |
 | PS2_Data                           | IBUF             | INPUT     | LVCMOS33             |       |          |      |              |          | 0 / 0    |
 | RS232_TxD                          | IOB              | OUTPUT    | LVTTL                |       | 8        | SLOW |              |          | 0 / 0    |

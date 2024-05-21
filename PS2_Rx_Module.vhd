@@ -13,27 +13,41 @@ entity PS2_Rx_Module is
 end PS2_Rx_Module;
 
 architecture Behavioral of PS2_Rx_Module is
+
+	-- States declaration
 	type state is (idle, busy, dataCheck, dataReady);
 	
+	-- variables for holding current state and next state to switch to
 	signal currentState, nextState : state;
+	
+	-- variable for holding incoming bits from port. 8- data bits, 3- config bits
 	signal dataReg: STD_LOGIC_VECTOR (10 downto 0) := "11111111111";
+	
+	-- variable for counting incoming bits (count how many bits was already received)
 	signal bitCounter: STD_LOGIC_VECTOR (3 downto 0) := "0000";
+	
+	-- variable for idendifying ps2 clock (it is being used to identify faling edge of the clock)
 	signal ps2ClockChangeReg: STD_LOGIC_VECTOR (1 downto 0) := "11";
+	
+	-- variable used to simplify 'if' statments. it is being set to '1' when it is faling edge of ps2 clock
 	signal isPs2ClockFalingEdge: STD_LOGIC := '0';
+	
+	-- variable used to indentify parity of recevied bits
 	signal parityCheck: STD_LOGIC := '0';
 	
 begin
 
-	-- Faling edge check + assign
+	-- In this preocess falling edge of ps2 clock is being detected
+	-- WARNING: if something do not work try swaping lines 44, 45
 	PS2_CLOCK_SYNCH : process(CLK) begin
-		if rising_edge(CLK) then
-			ps2ClockChangeReg(1) <= PS2_CLK; -- index 1 is current value
-			ps2ClockChangeReg(0) <= ps2ClockChangeReg(1); -- index 0 is previous value
+		if rising_edge(CLK) then -- whenever there is rising edge og MAIN clock
+			ps2ClockChangeReg(0) <= ps2ClockChangeReg(1); -- assign previus value (from index 1) to index 0
+			ps2ClockChangeReg(1) <= PS2_CLK; -- assign current value of ps2 clock into index 1 of ps2ClockChangeReg (current value of ps2 clock)
 		end if;
 	end process;
 	
 	-- assgin falling edge flag
-	isPs2ClockFalingEdge <= ps2ClockChangeReg(0) and (not ps2ClockChangeReg(1)); -- '1' -> '0' == falling edge
+	isPs2ClockFalingEdge <= ps2ClockChangeReg(0) and (not ps2ClockChangeReg(1)); -- from '1' to '0' == falling edge
 
 	
 	-- Count recived bits (used for state identyfication)

@@ -1,0 +1,7 @@
+[Inputs]
+DATA_RDY
+RESET
+=DATA_IN[7:0]=
+[Outputs]
+=DATA_OUT[7:0]=
+[BiDir]

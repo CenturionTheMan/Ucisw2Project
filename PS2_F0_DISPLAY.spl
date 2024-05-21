@@ -1,0 +1,10 @@
+[Inputs]
+CLK
+DATA_RDY
+F0_IN
+BUSY_IN
+=DATA_IN[7:0]=
+[Outputs]
+DATA_RDY_OUT
+=DATA_OUT[7:0]=
+[BiDir]

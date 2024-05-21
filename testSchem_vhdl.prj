@@ -1,3 +1,4 @@
-vhdl work "C:\Users\lab\Czw1115\Ucisw2Project\PS2_Rx_Module.vhd"
-vhdl work "C:\Users\lab\Czw1115\Ucisw2Project\PS2_FILTER.vhd"
-vhdl work "C:\Users\lab\Czw1115\Ucisw2Project\testSchem.vhf"
+vhdl work "C:\Users\lab\Czw1115\PS2_Rx_Module.vhd"
+vhdl work "C:\Users\lab\Czw1115\PS2_FILTER.vhd"
+vhdl work "C:\Users\lab\Czw1115\PS2_F0_DISPLAY.vhd"
+vhdl work "C:\Users\lab\Czw1115\testSchem.vhf"

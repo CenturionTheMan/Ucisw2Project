@@ -18,3 +18,11 @@ vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module P
 spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.sym 
 vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module PS2_FILTER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
 spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.sym 
+vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module PS2_FILTER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_FILTER.sym 
+vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module PS2_FILTER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/PS2_FILTER.sym 
+vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module PS2_FILTER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/PS2_FILTER.sym 
+vhdtdtfi -lib work PS2_FILTER.vhd -prj Ucisw2Project -o PS2_FILTER.spl -module PS2_FILTER -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_FILTER.spl C:/Users/lab/Czw1115/PS2_FILTER.sym 

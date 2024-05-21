@@ -1,0 +1,5 @@
+set -tmpdir "C:/Users/lab/Czw1115/xst/projnav.tmp"
+set -xsthdpdir "C:/Users/lab/Czw1115/xst"
+elaborate
+-ifn PS2_F0_DISPLAY.prj
+-ifmt mixed

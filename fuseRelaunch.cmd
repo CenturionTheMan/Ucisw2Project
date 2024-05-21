@@ -1,1 +1,1 @@
--intstyle "ise" -incremental -o "C:/Users/lab/Czw1115/Ucisw2Project/ps2FilterTestBench_isim_beh.exe" -prj "C:/Users/lab/Czw1115/Ucisw2Project/ps2FilterTestBench_beh.prj" "work.ps2FilterTestBench" 
+-intstyle "ise" -incremental -o "C:/Users/lab/Czw1115/ps2TestBench_isim_beh.exe" -prj "C:/Users/lab/Czw1115/ps2TestBench_beh.prj" "work.ps2TestBench" 

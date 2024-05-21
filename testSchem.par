@@ -1,7 +1,7 @@
 Release 14.7 par P.20131013 (nt64)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
-LAB016-06::  Thu Apr 18 13:37:07 2024
+LAB016-08::  Tue May 21 11:11:58 2024
 
 par -w -intstyle ise -ol high -t 1 testSchem_map.ncd testSchem.ncd
 testSchem.pcf 
@@ -20,7 +20,7 @@ Device speed data version:  "PRODUCTION 1.27 2013-10-13".
 
 Design Summary Report:
 
- Number of External IOBs                           6 out of 232     2%
+ Number of External IOBs                           5 out of 232     2%
 
    Number of External Input IOBs                  4
 
@@ -28,17 +28,17 @@ Design Summary Report:
         Number of LOCed External Input IBUFs      4 out of 4     100%
 
 
-   Number of External Output IOBs                 2
+   Number of External Output IOBs                 1
 
-      Number of External Output IOBs              2
-        Number of LOCed External Output IOBs      2 out of 2     100%
+      Number of External Output IOBs              1
+        Number of LOCed External Output IOBs      1 out of 1     100%
 
 
    Number of External Bidir IOBs                  0
 
 
    Number of BUFGMUXs                        1 out of 24      4%
-   Number of Slices                         53 out of 4656    1%
+   Number of Slices                         71 out of 4656    1%
       Number of SLICEMs                      0 out of 2328    0%
 
 
@@ -57,37 +57,37 @@ Total REAL time at the beginning of Placer: 0 secs
 Total CPU  time at the beginning of Placer: 0 secs 
 
 Phase 1.1  Initial Placement Analysis
-Phase 1.1  Initial Placement Analysis (Checksum:8f010c7c) REAL time: 0 secs 
+Phase 1.1  Initial Placement Analysis (Checksum:93a228b6) REAL time: 1 secs 
 
 Phase 2.7  Design Feasibility Check
-Phase 2.7  Design Feasibility Check (Checksum:8f010c7c) REAL time: 0 secs 
+Phase 2.7  Design Feasibility Check (Checksum:93a228b6) REAL time: 1 secs 
 
 Phase 3.31  Local Placement Optimization
-Phase 3.31  Local Placement Optimization (Checksum:8f010c7c) REAL time: 0 secs 
+Phase 3.31  Local Placement Optimization (Checksum:93a228b6) REAL time: 1 secs 
 
 Phase 4.2  Initial Clock and IO Placement
 
-Phase 4.2  Initial Clock and IO Placement (Checksum:9a291094) REAL time: 2 secs 
+Phase 4.2  Initial Clock and IO Placement (Checksum:9fcdd016) REAL time: 2 secs 
 
 Phase 5.30  Global Clock Region Assignment
-Phase 5.30  Global Clock Region Assignment (Checksum:9a291094) REAL time: 2 secs 
+Phase 5.30  Global Clock Region Assignment (Checksum:9fcdd016) REAL time: 2 secs 
 
 Phase 6.36  Local Placement Optimization
-Phase 6.36  Local Placement Optimization (Checksum:9a291094) REAL time: 2 secs 
+Phase 6.36  Local Placement Optimization (Checksum:9fcdd016) REAL time: 2 secs 
 
 Phase 7.8  Global Placement
+...
 ..
-..
-Phase 7.8  Global Placement (Checksum:c311d3ab) REAL time: 2 secs 
+Phase 7.8  Global Placement (Checksum:8147ddc4) REAL time: 2 secs 
 
 Phase 8.5  Local Placement Optimization
-Phase 8.5  Local Placement Optimization (Checksum:c311d3ab) REAL time: 2 secs 
+Phase 8.5  Local Placement Optimization (Checksum:8147ddc4) REAL time: 2 secs 
 
 Phase 9.18  Placement Optimization
-Phase 9.18  Placement Optimization (Checksum:a90ee272) REAL time: 2 secs 
+Phase 9.18  Placement Optimization (Checksum:4bc6008e) REAL time: 2 secs 
 
 Phase 10.5  Local Placement Optimization
-Phase 10.5  Local Placement Optimization (Checksum:a90ee272) REAL time: 2 secs 
+Phase 10.5  Local Placement Optimization (Checksum:4bc6008e) REAL time: 2 secs 
 
 Total REAL time to Placer completion: 2 secs 
 Total CPU  time to Placer completion: 2 secs 
@@ -98,13 +98,13 @@ Writing design to file testSchem.ncd
 Starting Router
 
 
-Phase  1  : 284 unrouted;      REAL time: 4 secs 
+Phase  1  : 358 unrouted;      REAL time: 4 secs 
 
-Phase  2  : 244 unrouted;      REAL time: 4 secs 
+Phase  2  : 302 unrouted;      REAL time: 4 secs 
 
-Phase  3  : 26 unrouted;      REAL time: 4 secs 
+Phase  3  : 50 unrouted;      REAL time: 4 secs 
 
-Phase  4  : 26 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 5 secs 
+Phase  4  : 50 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 5 secs 
 
 Phase  5  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 5 secs 
 
@@ -115,6 +115,12 @@ Phase  6  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL 
 Phase  7  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 5 secs 
 
 Phase  8  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 5 secs 
+WARNING:Route:455 - CLK Net:XLXI_8/currentState_cmp_eq0000 may have excessive skew because 
+      0 CLK pins and 1 NON_CLK pins failed to route using a CLK template.
+WARNING:Route:455 - CLK Net:XLXI_8/currentState_FSM_FFd2 may have excessive skew because 
+      0 CLK pins and 14 NON_CLK pins failed to route using a CLK template.
+WARNING:Route:455 - CLK Net:XLXN_84 may have excessive skew because 
+      1 CLK pins and 5 NON_CLK pins failed to route using a CLK template.
 
 Total REAL time to Router completion: 5 secs 
 Total CPU time to Router completion: 5 secs 
@@ -135,7 +141,15 @@ Generating Clock Report
 +---------------------+--------------+------+------+------------+-------------+
 |        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
 +---------------------+--------------+------+------+------------+-------------+
-|     Clk_50MHz_BUFGP | BUFGMUX_X1Y11| No   |   39 |  0.051     |  0.169      |
+|     Clk_50MHz_BUFGP | BUFGMUX_X1Y11| No   |   47 |  0.052     |  0.169      |
++---------------------+--------------+------+------+------------+-------------+
+|             XLXN_84 |         Local|      |    6 |  0.000     |  1.237      |
++---------------------+--------------+------+------+------------+-------------+
+|XLXI_8/currentState_ |              |      |      |            |             |
+|            FSM_FFd2 |         Local|      |   18 |  0.081     |  2.016      |
++---------------------+--------------+------+------+------------+-------------+
+|XLXI_8/currentState_ |              |      |      |            |             |
+|          cmp_eq0000 |         Local|      |    5 |  0.015     |  1.517      |
 +---------------------+--------------+------+------+------------+-------------+
 
 * Net Skew is the difference between the minimum and maximum routing
@@ -155,8 +169,8 @@ Asterisk (*) preceding a constraint indicates it was not met.
   Constraint                                |    Check    | Worst Case |  Best Case | Timing |   Timing   
                                             |             |    Slack   | Achievable | Errors |    Score   
 ----------------------------------------------------------------------------------------------------------
-  NET "Clk_50MHz_BUFGP/IBUFG" PERIOD = 20 n | SETUP       |    13.622ns|     6.378ns|       0|           0
-  s HIGH 50%                                | HOLD        |     0.943ns|            |       0|           0
+  NET "Clk_50MHz_BUFGP/IBUFG" PERIOD = 20 n | SETUP       |    13.961ns|     6.039ns|       0|           0
+  s HIGH 50%                                | HOLD        |     0.979ns|            |       0|           0
 ----------------------------------------------------------------------------------------------------------
 
 
@@ -177,7 +191,7 @@ Routing: Completed - No errors found.
 Timing: Completed - No errors found.
 
 Number of error messages: 0
-Number of warning messages: 0
+Number of warning messages: 3
 Number of info messages: 0
 
 Writing design to file testSchem.ncd

@@ -1,0 +1,49 @@
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -prj Ucisw2Project -o C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.vhi -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work PS2_F0_DISPLAY.vhd 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/Ucisw2Project/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/PS2_F0_DISPLAY.sym 
+vhdtdtfi -lib work PS2_F0_DISPLAY.vhd -prj Ucisw2Project -o PS2_F0_DISPLAY.spl -module PS2_F0_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e PS2_F0_DISPLAY.spl C:/Users/lab/Czw1115/PS2_F0_DISPLAY.sym 

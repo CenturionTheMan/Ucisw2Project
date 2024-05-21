@@ -6,7 +6,7 @@ entity PS2_LAST_BIT_INVERSER is
     Port (  DATA_RDY : in  STD_LOGIC;
             RESET : in STD_LOGIC;
             DATA_IN : in  STD_LOGIC_VECTOR (7 downto 0);
-            DATA_OUT : out  STD_LOGIC_VECTOR (7 downto 0);
+            DATA_OUT : out  STD_LOGIC_VECTOR (7 downto 0)
             );
 end PS2_LAST_BIT_INVERSER;
 
@@ -17,9 +17,9 @@ architecture Behavioral of PS2_LAST_BIT_INVERSER is
 begin
 
 	-- assign state
-	STATE_SETUP : process(DATA_RDY) begin
+	STATE_SETUP : process(DATA_RDY, RESET, nextState) begin
 		if DATA_RDY = '1' then
-			if reset = '1' then
+			if RESET = '1' then
 				currentState <= anyKey;
 			else
 				currentState <= nextState; 
@@ -28,7 +28,7 @@ begin
 	end process;
 
     -- handle states change
-	STATE_MACHINE : process(currentState) begin
+	STATE_MACHINE : process(currentState, DATA_IN) begin
 		nextState <= currentState;
 		
 		case currentState is
@@ -41,7 +41,6 @@ begin
 		end case;
 	end process;
 
-    DATA_OUT <= DATA_IN when currentState = anyKey else my_vector(7 downto 1) & not my_vector(0);
+    DATA_OUT <= DATA_IN when currentState = anyKey else DATA_IN(7 downto 1) & not DATA_IN(0);
 
 end Behavioral;
-

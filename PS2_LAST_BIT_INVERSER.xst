@@ -1,0 +1,5 @@
+set -tmpdir "C:/Users/lab/Czw1115/Ucisw2Project/xst/projnav.tmp"
+set -xsthdpdir "C:/Users/lab/Czw1115/Ucisw2Project/xst"
+elaborate
+-ifn PS2_LAST_BIT_INVERSER.prj
+-ifmt mixed

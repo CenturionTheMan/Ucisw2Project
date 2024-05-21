@@ -2,12 +2,12 @@ Command line:
    ps2TestBench_isim_beh.exe
      -simmode  gui
      -simrunnum  0
-     -socket  54791
+     -socket  64966
 
-Thu Mar 21 12:14:16 2024
+Tue May 21 11:08:06 2024
 
 
- Elaboration Time: 0.03125 sec
+ Elaboration Time: 0.046875 sec
 
  Current Memory Usage: 5151.48 Meg
 
@@ -20,9 +20,9 @@ Thu Mar 21 12:14:16 2024
  Total Traceable Variables  : 16
  Total Scalar Nets and Variables : 536
 
- Total Simulation Time: 0.765625 sec
+ Total Simulation Time: 1.32813 sec
 
- Current Memory Usage: 5151.48 Meg
+ Current Memory Usage: 4994.19 Meg
 
-Thu Mar 21 12:20:28 2024
+Tue May 21 11:10:27 2024
 

@@ -1,30 +1,6 @@
 --------------------------------------------------------------------------------
 -- Company: 
--- Engineer:
---
--- Create Date:   11:48:19 04/18/2024
--- Design Name:   
--- Module Name:   C:/Users/lab/Czw1115/Ucisw2Project/ps2FilterTestBench.vhd
--- Project Name:  Ucisw2Project
--- Target Device:  
--- Tool versions:  
--- Description:   
--- 
--- VHDL Test Bench Created by ISE for module: PS2_FILTER
--- 
--- Dependencies:
--- 
--- Revision:
--- Revision 0.01 - File Created
--- Additional Comments:
---
--- Notes: 
--- This testbench has been automatically generated using types std_logic and
--- std_logic_vector for the ports of the unit under test.  Xilinx recommends
--- that these types always be used for the top-level I/O of a design in order
--- to guarantee that the testbench will bind correctly to the post-implementation 
--- simulation model.
---------------------------------------------------------------------------------
+
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
  
@@ -60,8 +36,7 @@ ARCHITECTURE behavior OF ps2FilterTestBench IS
    signal DATA_OUT : std_logic_vector(7 downto 0);
    signal F0 : std_logic;
    signal DATA_READY_OUT : std_logic;
-   -- No clocks detected in port list. Replace <clock> below with 
-   -- appropriate port name 
+
  
    constant CLK_period : time := 20 ns;
  
@@ -94,50 +69,50 @@ BEGIN
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"F0";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		wait for 15 us;
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"F0";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
 		
 		DATA_IN <= X"81";
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 15 us;
    end process;
 
 END;

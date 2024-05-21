@@ -18,6 +18,9 @@ architecture Behavioral of PS2_FILTER is
 
 	signal prevData: STD_LOGIC_VECTOR (7 downto 0) := "11111111";
 	signal currentData : STD_LOGIC_VECTOR (7 downto 0) := "11111111";
+	
+	signal f0Signal : STD_LOGIC := '0';
+	signal dataReadyOutSignal : STD_LOGIC := '0';
 begin
 
 	BYTES_ASSIGMENT : process(CLK, DATA_READY) begin
@@ -31,16 +34,17 @@ begin
 
 	F0_PROCESS : process(CLK, DATA_READY) begin
         if rising_edge(CLK) then
-			DATA_READY_OUT <= DATA_READY;
+			dataReadyOutSignal <= DATA_READY;
 			if prevData = F0_CODE then
-				F0 <= '1';
+				f0Signal <= '1';
 			else
-				F0 <= '0';
+				f0Signal <= '0';
 			end if;
         end if;
     end process;
 
 DATA_OUT <= DATA_IN;
+F0 <= f0Signal;
+DATA_READY_OUT <= '0' when currentData = F0_CODE else dataReadyOutSignal;
 
 end Behavioral;
-

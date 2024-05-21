@@ -21,7 +21,7 @@
 #include <malloc.h>
 #define alloca _alloca
 #endif
-static const char *ng0 = "C:/Users/lab/Czw1115/Ucisw2Project/ps2TestBench.vhd";
+static const char *ng0 = "C:/Users/lab/Czw1115/ps2TestBench.vhd";
 extern char *IEEE_P_2592010699;
 
 unsigned char ieee_p_2592010699_sub_2507238156_503743352(char *, unsigned char , unsigned char );
@@ -180,7 +180,7 @@ LAB0:    t6 = (t5 + 0U);
     t9 = (t9 + 1);
     t7 = (t6 + 12U);
     *((unsigned int *)t7) = t9;
-    t7 = (t0 + 6052);
+    t7 = (t0 + 5900);
     t13 = ((IEEE_P_2592010699) + 4024);
     t15 = (t14 + 0U);
     t16 = (t15 + 0U);
@@ -423,7 +423,7 @@ LAB6:    *((char **)t1) = &&LAB7;
 LAB1:    return;
 LAB4:    xsi_set_current_line(106, ng0);
     t2 = (t0 + 3168);
-    t4 = (t0 + 6054);
+    t4 = (t0 + 5902);
     work_a_4060809181_2372691052_sub_3811968552_952992138(t0, t2, t4);
     xsi_set_current_line(107, ng0);
     t3 = (200 * 1000000LL);
@@ -439,9 +439,12 @@ LAB7:    goto LAB5;
 
 LAB8:    xsi_set_current_line(108, ng0);
     t2 = (t0 + 3168);
-    t4 = (t0 + 6062);
+    t4 = (t0 + 5910);
     work_a_4060809181_2372691052_sub_3811968552_952992138(t0, t2, t4);
     xsi_set_current_line(109, ng0);
+    t3 = (200 * 1000000LL);
+    t2 = (t0 + 3168);
+    xsi_process_wait(t2, t3);
 
 LAB14:    *((char **)t1) = &&LAB15;
     goto LAB1;
@@ -450,11 +453,40 @@ LAB9:    goto LAB8;
 
 LAB11:    goto LAB9;
 
-LAB12:    goto LAB2;
+LAB12:    xsi_set_current_line(110, ng0);
+    t2 = (t0 + 3168);
+    t4 = (t0 + 5918);
+    work_a_4060809181_2372691052_sub_3811968552_952992138(t0, t2, t4);
+    xsi_set_current_line(111, ng0);
+    t3 = (200 * 1000000LL);
+    t2 = (t0 + 3168);
+    xsi_process_wait(t2, t3);
+
+LAB18:    *((char **)t1) = &&LAB19;
+    goto LAB1;
 
 LAB13:    goto LAB12;
 
 LAB15:    goto LAB13;
+
+LAB16:    xsi_set_current_line(112, ng0);
+    t2 = (t0 + 3168);
+    t4 = (t0 + 5926);
+    work_a_4060809181_2372691052_sub_3811968552_952992138(t0, t2, t4);
+    xsi_set_current_line(114, ng0);
+
+LAB22:    *((char **)t1) = &&LAB23;
+    goto LAB1;
+
+LAB17:    goto LAB16;
+
+LAB19:    goto LAB17;
+
+LAB20:    goto LAB2;
+
+LAB21:    goto LAB20;
+
+LAB23:    goto LAB21;
 
 }
 
