@@ -1,43 +1,10 @@
---------------------------------------------------------------------------------
--- Company: 
--- Engineer:
---
--- Create Date:   19:24:41 03/20/2024
--- Design Name:   
--- Module Name:   D:/Ucisw2Project/ps2TestBench.vhd
--- Project Name:  Ucisw2Project
--- Target Device:  
--- Tool versions:  
--- Description:   
--- 
--- VHDL Test Bench Created by ISE for module: PS2_Rx_Module
--- 
--- Dependencies:
--- 
--- Revision:
--- Revision 0.01 - File Created
--- Additional Comments:
---
--- Notes: 
--- This testbench has been automatically generated using types std_logic and
--- std_logic_vector for the ports of the unit under test.  Xilinx recommends
--- that these types always be used for the top-level I/O of a design in order
--- to guarantee that the testbench will bind correctly to the post-implementation 
--- simulation model.
---------------------------------------------------------------------------------
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
- 
--- Uncomment the following library declaration if using
--- arithmetic functions with Signed or Unsigned values
---USE ieee.numeric_std.ALL;
  
 ENTITY ps2TestBench IS
 END ps2TestBench;
  
 ARCHITECTURE behavior OF ps2TestBench IS 
- 
-    -- Component Declaration for the Unit Under Test (UUT)
  
     COMPONENT PS2_Rx_Module
     PORT(
