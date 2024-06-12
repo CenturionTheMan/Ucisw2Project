@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <report-views version="2.0" >
  <header>
-  <DateModified>2024-06-12T18:13:38</DateModified>
+  <DateModified>2024-06-12T21:06:55</DateModified>
   <ModuleName>testSchem</ModuleName>
-  <SummaryTimeStamp>2024-05-16T12:47:41</SummaryTimeStamp>
+  <SummaryTimeStamp>2024-06-12T21:04:15</SummaryTimeStamp>
   <SavedFilePath>D:/GoogleDriveMirror/Studia/Studia_sem_6/UCISW2/Ucisw2Project/iseconfig/testSchem.xreport</SavedFilePath>
   <ImplementationReportsDirectory>D:/TMP_XILINX\</ImplementationReportsDirectory>
   <DateInitialized>2024-04-18T11:20:32</DateInitialized>
@@ -19,7 +19,7 @@
     <toc-item title="Detailed Reports" target="Detailed Reports" />
    </view>
    <view inputState="Unknown" program="implementation" contextTags="FPGA_ONLY" hidden="true" type="HTML" file="testSchem_envsettings.html" label="System Settings" />
-   <view inputState="Translated" program="map" locator="MAP_IOB_TABLE" contextTags="FPGA_ONLY" type="IOBProperties" file="testSchem_map.xrpt" label="IOB Properties" />
+   <view inputState="Translated" program="map" locator="MAP_IOB_TABLE" contextTags="FPGA_ONLY" type="IOBProperties" file="testSchem_map.xrpt" showConstraints="0" label="IOB Properties" />
    <view inputState="Translated" program="map" contextTags="FPGA_ONLY" hidden="true" type="Control_Sets" file="testSchem_map.xrpt" label="Control Set Information" />
    <view inputState="Translated" program="map" locator="MAP_MODULE_HIERARCHY" contextTags="FPGA_ONLY" type="Module_Utilization" file="testSchem_map.xrpt" label="Module Level Utilization" />
    <view inputState="Mapped" program="par" locator="CONSTRAINT_TABLE" contextTags="FPGA_ONLY" type="ConstraintsData" file="testSchem.ptwx" label="Timing Constraints" translator="ptwxToTableXML.xslt" />
