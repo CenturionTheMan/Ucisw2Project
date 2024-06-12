@@ -32,7 +32,7 @@ ARCHITECTURE behavior OF ps2FilterTestBench IS
 
  
    constant CLK_period : time := 20 ns;
-   constant LONG_PERIOD : time := 100 ns;
+   constant LONG_PERIOD : time := 10 ns;
  
 BEGIN
  
@@ -58,35 +58,35 @@ BEGIN
 
    tmp :process
    begin
-		wait for 15 us;
+		wait for 100 us;
 	
 		DATA_IN <= X"81";
-		wait for 550 us;
+		wait for 5 us;
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 1 us;
 		
 		DATA_IN <= X"F0";
-		wait for 550 us;
+		wait for 5 us;
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 1 us;
 		 
 		DATA_IN <= X"81";
-		wait for 550 us;
+		wait for 5 us;
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 1 us;
 		
 		DATA_IN <= X"11";
-		wait for 550 us;
+		wait for 5 us;
 		DATA_READY <= '1';
 		wait for CLK_period;
 		DATA_READY <= '0';
-		wait for 200 us;
+		wait for 1 us;
 
 	
    end process;
